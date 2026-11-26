@@ -117,3 +117,27 @@ em{font-weight:400;color:var(--green)}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}.hero-image{animation:none}.work-image img,.button{transition:none}.motion-toggle{display:none}
 }
+
+.hero-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 15px 25px;
+  border: 2px solid var(--green);
+  border-radius: 40px;
+  background: var(--lime);
+  color: var(--deep);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 5px 0 rgba(24, 60, 48, .12);
+}
+.hero-actions .text-link:hover {
+  background: #c6e778;
+}
+@media (max-width: 520px) {
+  .hero-actions .text-link {
+    width: 100%;
+  }
+}
