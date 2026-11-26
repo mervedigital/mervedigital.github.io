@@ -53,3 +53,10 @@ document.querySelectorAll('[data-accordion] details').forEach((item) => {
     });
   });
 });
+
+const motionButton = document.querySelector('[data-motion]');
+motionButton?.addEventListener('click', () => {
+  const paused = document.body.classList.toggle('motion-paused');
+  motionButton.setAttribute('aria-pressed', String(paused));
+  motionButton.textContent = paused ? 'Hareketi başlat' : 'Hareketi durdur';
+});
